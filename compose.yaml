@@ -14,7 +14,7 @@
 services:
   fishnet:
     # :edge follows main; pin a sha-<short> tag to stay on one build.
-    image: ghcr.io/first-uninteresting-username/fishnet-monitor:edge@sha256:4ba4727a36d13edc606e2c928745474d42a548d24828148ab5801ed11f403665
+    image: ghcr.io/first-uninteresting-username/fishnet-monitor:edge@sha256:6565096084503863b2da47f771fd3760945834cce3a7f83f1745cd689891efc8
     restart: unless-stopped
     environment:
       # Your fishnet key from https://lichess.org/get-fishnet. Every other
