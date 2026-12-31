@@ -31,7 +31,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry \
 # Renovate (docker:pinDigests) updates the digest when upstream pushes a new
 # :2 image.
 # ---------------------------------------------------------------------------
-FROM docker.io/niklasf/fishnet:2@sha256:cfc5b999aa5e61ada4684023e44607723a4926c8391c1d341ae544dee6e1c141
+FROM docker.io/niklasf/fishnet:2@sha256:2864342523e2c6461f6d0be262a97424787bc95684e22a69834db93aa2732e13
 
 LABEL org.opencontainers.image.title="fishnet-monitor" \
       org.opencontainers.image.description="Official lichess fishnet client with a built-in monitoring dashboard and Prometheus metrics" \
